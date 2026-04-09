@@ -2,7 +2,12 @@ const projectsData = [
     { 
       img: 'https://storage.googleapis.com/operfluxo/projetos_gerais/projetoPortfolio.png', 
       titulo: 'Meu Portfólio', 
-      link: 'https://github.com' 
+      link: 'https://github.com/franferreiraalencar-coder/Meu-portifolio' 
+    },
+    {
+      img: 'https://storage.googleapis.com/operfluxo/projetos_gerais/projetoPortfolio.png',
+      titulo: 'Meu Portfólio React',
+      link: 'https://github.com/franferreiraalencar-coder/Meu-portifolio-react'
     }
 ];
 
